@@ -12,7 +12,7 @@ const theme = extendTheme({
     heading: nextFont.style.fontFamily,
     body: nextFont.style.fontFamily,
   },
-  color: {
+  colors: {
     asasBlack: "#090909",
     asasGray: "#ADADAD",
     asasRed: "#D71920",

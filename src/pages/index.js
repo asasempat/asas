@@ -1,3 +1,5 @@
+import Banner from "@/components/Banner";
+import Navbar from "@/components/Navbar";
 import { Box, Text } from "@chakra-ui/react";
 import Head from "next/head";
 
@@ -10,11 +12,10 @@ export default function Home() {
         <meta name='viewport' content='width=device-width, initial-scale=1' />
         <link rel='icon' href='/favicon.ico' />
       </Head>
-      <main>
-        <Text color='red.600' fontWeight='500'>
-          Hello World
-        </Text>
-      </main>
+      <Box>
+        <Navbar />
+        <Banner />
+      </Box>
     </>
   );
 }
