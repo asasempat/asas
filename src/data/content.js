@@ -159,7 +159,7 @@ export const content = {
       ],
     },
     marketProfile: {
-      title: "Profil Produk",
+      title: "Profil Pasar",
       description: [
         "Di dalam negeri, kami memasok sekitar 500.000 metrik ton batubara ke pembangkit listrik dan perusahaan energi setiap tahunnya. Pelanggan kami antara lain PLN Batubara Niaga, PT Aneka Tambang (Tbk) dan Indonesia Power (IP).",
         "Volume ekspor kami adalah sekitar 4.000.000 metrik ton, memasok ke India, China, Pakistan, Korea dan beberapa negara di kawasan Asia Tenggara. Pelanggan kami antara lain Trafigura, Far East Commodities, dan Glencore.",

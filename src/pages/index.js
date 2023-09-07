@@ -4,6 +4,9 @@ import { Box, Text } from "@chakra-ui/react";
 import Head from "next/head";
 import About from "@/components/sections/About";
 import MarketProfile from "@/components/sections/MarketProfile";
+import Legality from "@/components/sections/Legality";
+import VisionMission from "@/components/sections/VisionMission";
+import Footer from "@/components/sections/Footer";
 
 export default function Home() {
   return (
@@ -19,6 +22,9 @@ export default function Home() {
         <Banner />
         <About />
         <MarketProfile />
+        <VisionMission />
+        <Legality />
+        <Footer />
       </Box>
     </>
   );
