@@ -1,7 +1,9 @@
-import Banner from "@/components/Banner";
+import Banner from "@/components/sections/Banner";
 import Navbar from "@/components/Navbar";
 import { Box, Text } from "@chakra-ui/react";
 import Head from "next/head";
+import About from "@/components/sections/About";
+import MarketProfile from "@/components/sections/MarketProfile";
 
 export default function Home() {
   return (
@@ -15,6 +17,8 @@ export default function Home() {
       <Box>
         <Navbar />
         <Banner />
+        <About />
+        <MarketProfile />
       </Box>
     </>
   );
