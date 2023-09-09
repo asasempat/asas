@@ -62,6 +62,9 @@ export const content = {
         "Our export volume is about 4,000,000 metric tons, supplying to India, China, Pakistan, Korea and several countries in Southeast Asia region. Our customers include Trafigura, Far East Commodities, and Glencore.",
       ],
     },
+    product: {
+      title: "Our Product",
+    },
     customer: {
       title: "Our Customer",
       subtitleOne: "Domestic",
@@ -99,6 +102,16 @@ export const content = {
     },
     bod: {
       title: "Board of Management",
+      description: [
+        {
+          name: "Shesira Nurasma Said",
+          position: "Komisaris",
+        },
+        {
+          name: "Alysha Chandra Said",
+          position: "Direktur",
+        },
+      ],
     },
     officeAddress: {
       title: "Office Address",
@@ -165,6 +178,9 @@ export const content = {
         "Volume ekspor kami adalah sekitar 4.000.000 metrik ton, memasok ke India, China, Pakistan, Korea dan beberapa negara di kawasan Asia Tenggara. Pelanggan kami antara lain Trafigura, Far East Commodities, dan Glencore.",
       ],
     },
+    product: {
+      title: "Produk Kami",
+    },
     customer: {
       title: "Pelanggan Kami",
       subtitleOne: "Domestik",
@@ -202,6 +218,16 @@ export const content = {
     },
     bod: {
       title: "Struktur Organisasi",
+      description: [
+        {
+          name: "Shesira Nurasma Said",
+          position: "Komisaris",
+        },
+        {
+          name: "Alysha Chandra Said",
+          position: "Direktur",
+        },
+      ],
     },
     officeAddress: {
       title: "Alamat Kantor",

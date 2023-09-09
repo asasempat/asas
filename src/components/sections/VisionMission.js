@@ -1,6 +1,5 @@
 import {
   Box,
-  Container,
   Flex,
   Heading,
   SimpleGrid,
@@ -15,7 +14,11 @@ const VisionMission = () => {
   const { language } = useLanguage();
   const [isSmallestThan768] = useMediaQuery("(max-width: 1200px)");
   return (
-    <SimpleGrid columns={{ base: 1, lg: 2 }} minH='50vh' alignItems='center'>
+    <SimpleGrid
+      columns={{ base: 1, lg: 2 }}
+      minH='50vh'
+      alignItems='center'
+      id='visionmision'>
       <Image
         src='/back_visi-misi.jpg'
         alt=''
@@ -37,7 +40,8 @@ const VisionMission = () => {
         <Flex flexDir='column' justifyContent='center'>
           <Heading
             as='h2'
-            marginBlock={{ base: "1.2rem", lg: "0.5rem" }}
+            marginBlockStart={{ base: "2rem", lg: "1.4rem" }}
+            marginBlockEnd={{ base: "1.2rem", lg: "0.5rem" }}
             fontSize={{ base: "1.8rem", lg: "2.8rem" }}>
             {content[language].visMis.vision.title.length > 0 && (
               <Flex

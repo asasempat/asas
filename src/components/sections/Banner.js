@@ -1,6 +1,13 @@
-import { Box, Button, Center, Flex, Text } from "@chakra-ui/react";
+import { Button, Center, Flex, Text } from "@chakra-ui/react";
 
 const Banner = () => {
+  const handleScrollDown = () => {
+    window.scrollTo({
+      top: 800,
+      behavior: "smooth",
+    });
+  };
+
   return (
     <Center
       bgImage='/Banner.jpg'
@@ -65,8 +72,11 @@ const Banner = () => {
           color='white'
           cursor='pointer'
           fontSize={{ base: "md", md: "lg", lg: "xl" }}
-          borderRadius='0'
-          paddingInline={{ base: "1.5rem", lg: "2rem" }}>
+          borderRadius='5px'
+          paddingInline={{ base: "1.5rem", lg: "2rem" }}
+          transition='transform .2s ease-in-out'
+          _hover={{ transform: "translateY(10px)" }}
+          onClick={handleScrollDown}>
           Explore
         </Button>
       </Center>

@@ -1,6 +1,5 @@
 import {
   Box,
-  Container,
   Flex,
   Heading,
   SimpleGrid,
@@ -15,7 +14,11 @@ const About = () => {
   const { language } = useLanguage();
   const [isSmallestThan768] = useMediaQuery("(max-width: 1200px)");
   return (
-    <SimpleGrid columns={{ base: 1, lg: 2 }} minH='50vh' alignItems='center'>
+    <SimpleGrid
+      columns={{ base: 1, lg: 2 }}
+      minH='50vh'
+      alignItems='center'
+      id='about'>
       {!isSmallestThan768 && (
         <Image
           src='/about.jpg'
