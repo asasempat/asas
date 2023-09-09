@@ -13,7 +13,6 @@ import Supplier from "@/components/sections/Supplier";
 import Shipment from "@/components/sections/Shipment";
 import BoD from "@/components/sections/BoD";
 import Contact from "@/components/sections/Contact";
-import { useEffect } from "react";
 
 export default function Home() {
   return (

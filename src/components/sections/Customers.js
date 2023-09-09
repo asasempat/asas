@@ -20,7 +20,7 @@ const Customers = () => {
       paddingBlock='3rem'
       marginInline='auto'
       textAlign='center'
-      id='clients'
+      id='customers'
       maxW='1200px'>
       <Heading
         as='h2'
@@ -63,7 +63,7 @@ const Customers = () => {
           </Heading>
 
           <SimpleGrid
-            columns={{ base: 1, md: 2, lg: 4 }}
+            columns={{ base: 2, md: 2, lg: 4 }}
             gap='1rem'
             justifyItems='center'>
             {customers.domestic.map((customer, index) => (
@@ -102,7 +102,7 @@ const Customers = () => {
           </Heading>
           <SimpleGrid
             gap='0.5rem'
-            columns={{ base: 1, md: 2, lg: 3 }}
+            columns={{ base: 2, md: 2, lg: 3 }}
             justifyItems='center'>
             {customers.export.map((customer, index) => (
               <Image

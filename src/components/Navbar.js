@@ -12,12 +12,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
-const ListNavbar = ({ direction }) => {
+const ListNavbar = ({ direction, handleRemoveActiveMenu, setActiveMenu }) => {
   const { language, changeLanguage } = useLanguage();
 
   const handleChangeLanguage = (e) => {
     changeLanguage(e.target.value);
+    setActiveMenu(false);
   };
+
   return (
     <Flex
       gap='1rem'
@@ -27,11 +29,8 @@ const ListNavbar = ({ direction }) => {
       width={direction === "column" && "100%"}
       padding={direction === "column" ? "1rem 2rem" : "0"}>
       {content[language].nav.map((navlist, index) => (
-        <Link key={index} href={navlist.link}>
-          <Text
-            color='white'
-            width='100%'
-            _hover={{ color: direction === "row" ? "white" : "asasRed" }}>
+        <Link key={index} href={navlist.link} onClick={handleRemoveActiveMenu}>
+          <Text color='white' width='100%' _hover={{ color: "asasRed" }}>
             {navlist.title}
           </Text>
         </Link>
@@ -39,6 +38,7 @@ const ListNavbar = ({ direction }) => {
       <Select
         defaultValue='en'
         onChange={handleChangeLanguage}
+        value={language}
         marginLeft='-1rem'
         color='white'
         border='none'
@@ -64,8 +64,6 @@ const ListNavbar = ({ direction }) => {
   );
 };
 
-const isBrowser = () => typeof window !== "undefined";
-
 const Navbar = () => {
   const [activeMenu, setActiveMenu] = useState(false);
   const [isSmallestThan800] = useMediaQuery("(max-width: 768px)");
@@ -85,6 +83,24 @@ const Navbar = () => {
     setActiveMenu(!activeMenu);
   };
 
+  const handleRemoveActiveMenu = (e) => {
+    setActiveMenu(false);
+    let anchorlinks = document.querySelectorAll('a[href^="#"]');
+
+    for (let item of anchorlinks) {
+      item.addEventListener("click", (e) => {
+        let hashval = item.getAttribute("href");
+        let target = document.querySelector(hashval);
+        target.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+        history.pushState(null, null, hashval);
+        e.preventDefault();
+      });
+    }
+  };
+
   return (
     <Box
       position='fixed'
@@ -96,7 +112,13 @@ const Navbar = () => {
       paddingBlock='0.5rem'>
       <Container maxW={{ xl: "1200px", "2xl": "1400px" }}>
         <Flex alignItems='center' height='60px' justifyContent='space-between'>
-          <Image src='/logo_asas.png' alt='Logo Asas' width={50} height={51} />
+          <Image
+            src={stateScrollDown ? "/logo_master_red.png" : "/logo_asas.png"}
+            alt='Logo Asas'
+            width={50}
+            height={51}
+            style={{ objectFit: "contain", width: "auto", height: "51px" }}
+          />
           {isSmallestThan800 ? (
             <Box onClick={showNavbar}>
               <Image
@@ -112,7 +134,13 @@ const Navbar = () => {
           )}
         </Flex>
       </Container>
-      {activeMenu && <ListNavbar direction='column' />}
+      {activeMenu && (
+        <ListNavbar
+          direction='column'
+          handleRemoveActiveMenu={handleRemoveActiveMenu}
+          setActiveMenu={setActiveMenu}
+        />
+      )}
     </Box>
   );
 };

@@ -18,8 +18,8 @@ export const content = {
       },
       {
         id: 4,
-        title: "Clients",
-        link: "#clients",
+        title: "Customers",
+        link: "#customers",
       },
       {
         id: 5,
@@ -40,11 +40,6 @@ export const content = {
         id: 8,
         title: "Contact",
         link: "#contact",
-      },
-      {
-        id: 9,
-        title: "Vision & Mission",
-        link: "#visionmision",
       },
     ],
     about: {
@@ -139,8 +134,8 @@ export const content = {
       },
       {
         id: 4,
-        title: "Klien",
-        link: "#clients",
+        title: "Pelanggan",
+        link: "#customers",
       },
       {
         id: 5,
@@ -210,7 +205,7 @@ export const content = {
       },
     },
     legality: {
-      title: "Legality",
+      title: "Legalitas",
       description: [
         "Dasar Hukum Pendirian Perusahaan kami adalah Akta Notaris No. 01 tertanggal 03 Januari 2020 dan Pengesahan Menteri Hukum dan Hak Asasi Manusia No. AHU-0002007.AH.01.01.Tahun 2020 tertanggal 14 Januari 2022. ",
         "Izin Usaha Pertambangan Khusus (IUP-K) Pengangkutan dan Penjualan Nomor 368/1/IUP//PMDN/2021 tertanggal 07 Mei 2021.",
