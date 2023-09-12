@@ -9,6 +9,7 @@ import {
 import Image from "next/image";
 import { content } from "@/data/content";
 import useLanguage from "@/store/language";
+import Reveal from "@/components/Reveal";
 
 const Legality = () => {
   const { language } = useLanguage();
@@ -39,47 +40,51 @@ const Legality = () => {
         order='2'
         maxW={{ base: "550px", "2xl": "650px" }}
         marginInline='auto'>
-        <Flex flexDir='column' justifyContent='center'>
-          <Heading
-            as='h2'
-            marginBlock={{ base: "1.2rem", lg: "0.5rem" }}
-            fontSize={{ base: "1.8rem", lg: "2.8rem" }}>
-            {content[language].legality.title.length > 0 && (
-              <Flex
-                flexDir='row'
-                justifyContent={{ base: "center", lg: "flex-start" }}>
-                <Text color='asasRed' as='span'>
-                  {content[language].legality.title.slice(0, 1)}
-                </Text>
-                <Text color='asasBlack' as='span'>
-                  {content[language].legality.title.slice(1)}
-                </Text>
-              </Flex>
+        <Reveal>
+          <Flex flexDir='column' justifyContent='center'>
+            <Heading
+              as='h2'
+              marginBlock={{ base: "1.2rem", lg: "0.5rem" }}
+              fontSize={{ base: "1.8rem", lg: "2.8rem" }}>
+              {content[language].legality.title.length > 0 && (
+                <Flex
+                  flexDir='row'
+                  justifyContent={{ base: "center", lg: "flex-start" }}>
+                  <Text color='asasRed' as='span'>
+                    {content[language].legality.title.slice(0, 1)}
+                  </Text>
+                  <Text color='asasBlack' as='span'>
+                    {content[language].legality.title.slice(1)}
+                  </Text>
+                </Flex>
+              )}
+            </Heading>
+            {isSmallestThan768 && (
+              <Image
+                src='/legality.jpg'
+                alt=''
+                width={750}
+                height={400}
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  maxHeight: "400px",
+                  objectFit: "cover",
+                }}
+              />
             )}
-          </Heading>
-          {isSmallestThan768 && (
-            <Image
-              src='/legality.jpg'
-              alt=''
-              width={750}
-              height={400}
-              style={{
-                width: "100%",
-                height: "100%",
-                maxHeight: "400px",
-                objectFit: "cover",
-              }}
-            />
-          )}
-          <Box textAlign='justify' paddingInline={{ base: "1.5rem", lg: "0" }}>
-            {content[language].legality.description.length > 0 &&
-              content[language].legality.description.map((text, index) => (
-                <Text key={index} marginBlock='0.8rem' fontSize='1.15rem'>
-                  {text}
-                </Text>
-              ))}
-          </Box>
-        </Flex>
+            <Box
+              textAlign='justify'
+              paddingInline={{ base: "1.5rem", lg: "0" }}>
+              {content[language].legality.description.length > 0 &&
+                content[language].legality.description.map((text, index) => (
+                  <Text key={index} marginBlock='0.8rem' fontSize='1.15rem'>
+                    {text}
+                  </Text>
+                ))}
+            </Box>
+          </Flex>
+        </Reveal>
       </Box>
     </SimpleGrid>
   );

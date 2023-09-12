@@ -8,6 +8,7 @@ import {
 } from "@chakra-ui/react";
 import { content } from "@/data/content";
 import useLanguage from "@/store/language";
+import Reveal from "@/components/Reveal";
 
 const Contact = () => {
   const { language } = useLanguage();
@@ -69,15 +70,17 @@ const Contact = () => {
               referrerpolicy='no-referrer-when-downgrade'
             />
           )}
-          <Box
-            textAlign='justify'
-            marginBlockStart='0.7rem'
-            paddingInline={{ base: "1.5rem", lg: "0" }}>
-            <Text>{content[language].officeAddress.address}</Text>
-            <Text marginBlockStart='0.6rem'>
-              {content[language].officeAddress.email}
-            </Text>
-          </Box>
+          <Reveal>
+            <Box
+              textAlign='justify'
+              marginBlockStart='0.7rem'
+              paddingInline={{ base: "1.5rem", lg: "0" }}>
+              <Text>{content[language].officeAddress.address}</Text>
+              <Text marginBlockStart='0.6rem'>
+                {content[language].officeAddress.email}
+              </Text>
+            </Box>
+          </Reveal>
         </Flex>
       </Box>
     </SimpleGrid>

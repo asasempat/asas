@@ -1,6 +1,7 @@
 import { content } from "@/data/content";
 import useLanguage from "@/store/language";
 import { Box, Center, Container, Flex, Heading, Text } from "@chakra-ui/react";
+import Reveal from "@/components/Reveal";
 
 const BoD = () => {
   const { language } = useLanguage();
@@ -25,29 +26,31 @@ const BoD = () => {
             </Flex>
           )}
         </Heading>
-        <Flex
-          justifyContent='space-evenly'
-          width='100%'
-          gap='1rem'
-          flexDir={{ base: "column", lg: "row" }}>
-          {content[language].bod.description.length > 0 &&
-            content[language].bod.description.map((desc, index) => (
-              <Box
-                key={index}
-                border='3px solid red'
-                width='500px'
-                maxW='100%'
-                paddingBlock='1.5rem'
-                textAlign='center'>
-                <Heading as='h5' fontSize={{ base: "1.2rem", lg: "1.5rem" }}>
-                  {desc.name}
-                </Heading>
-                <Text fontSize={{ base: "1rem", lg: "1.2rem" }}>
-                  {desc.position}
-                </Text>
-              </Box>
-            ))}
-        </Flex>
+        <Reveal>
+          <Flex
+            justifyContent='space-evenly'
+            width='100%'
+            gap='1rem'
+            flexDir={{ base: "column", lg: "row" }}>
+            {content[language].bod.description.length > 0 &&
+              content[language].bod.description.map((desc, index) => (
+                <Box
+                  key={index}
+                  border='3px solid red'
+                  width='500px'
+                  maxW='100%'
+                  paddingBlock='1.5rem'
+                  textAlign='center'>
+                  <Heading as='h5' fontSize={{ base: "1.2rem", lg: "1.5rem" }}>
+                    {desc.name}
+                  </Heading>
+                  <Text fontSize={{ base: "1rem", lg: "1.2rem" }}>
+                    {desc.position}
+                  </Text>
+                </Box>
+              ))}
+          </Flex>
+        </Reveal>
       </Center>
     </Container>
   );

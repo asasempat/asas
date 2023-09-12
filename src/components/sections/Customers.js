@@ -12,6 +12,7 @@ import {
 } from "@chakra-ui/react";
 import Image from "next/image";
 import React from "react";
+import Reveal from "@/components/Reveal";
 
 const Customers = () => {
   const { language } = useLanguage();
@@ -62,26 +63,28 @@ const Customers = () => {
             )}
           </Heading>
 
-          <SimpleGrid
-            columns={{ base: 2, md: 2, lg: 4 }}
-            gap='1rem'
-            justifyItems='center'>
-            {customers.domestic.map((customer, index) => (
-              <Image
-                key={index}
-                src={customer}
-                alt='Logo Customer'
-                width={120}
-                height={80}
-                style={{
-                  maxWidth: "100%",
-                  width: "100%",
-                  height: "90px",
-                  objectFit: "contain",
-                }}
-              />
-            ))}
-          </SimpleGrid>
+          <Reveal>
+            <SimpleGrid
+              columns={{ base: 2, md: 2, lg: 4 }}
+              gap='1rem'
+              justifyItems='center'>
+              {customers.domestic.map((customer, index) => (
+                <Image
+                  key={index}
+                  src={customer}
+                  alt='Logo Customer'
+                  width={120}
+                  height={80}
+                  style={{
+                    maxWidth: "100%",
+                    width: "100%",
+                    height: "90px",
+                    objectFit: "contain",
+                  }}
+                />
+              ))}
+            </SimpleGrid>
+          </Reveal>
         </Box>
         <Box marginBlockStart={{ base: "2rem", lg: "0" }}>
           <Heading
@@ -100,26 +103,28 @@ const Customers = () => {
               </Flex>
             )}
           </Heading>
-          <SimpleGrid
-            gap='0.5rem'
-            columns={{ base: 2, md: 2, lg: 3 }}
-            justifyItems='center'>
-            {customers.export.map((customer, index) => (
-              <Image
-                key={index}
-                src={customer}
-                alt='Logo Customer'
-                width={150}
-                height={80}
-                style={{
-                  maxWidth: "100%",
-                  width: "120px",
-                  height: "90px",
-                  objectFit: "contain",
-                }}
-              />
-            ))}
-          </SimpleGrid>
+          <Reveal>
+            <SimpleGrid
+              gap='0.5rem'
+              columns={{ base: 2, md: 2, lg: 3 }}
+              justifyItems='center'>
+              {customers.export.map((customer, index) => (
+                <Image
+                  key={index}
+                  src={customer}
+                  alt='Logo Customer'
+                  width={150}
+                  height={80}
+                  style={{
+                    maxWidth: "100%",
+                    width: "120px",
+                    height: "90px",
+                    objectFit: "contain",
+                  }}
+                />
+              ))}
+            </SimpleGrid>
+          </Reveal>
         </Box>
       </SimpleGrid>
     </Container>

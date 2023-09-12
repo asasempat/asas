@@ -3,6 +3,7 @@ import { shippment } from "@/data/support";
 import useLanguage from "@/store/language";
 import { Center, Container, Flex, Heading, Text } from "@chakra-ui/react";
 import Image from "next/image";
+import Reveal from "@/components/Reveal";
 
 const Shipment = () => {
   const { language } = useLanguage();
@@ -28,24 +29,26 @@ const Shipment = () => {
             </Flex>
           )}
         </Heading>
-        <Center
-          gap='2rem'
-          flexDir={{ base: "column", lg: "row" }}
-          alignItems='center'>
-          {shippment.map((shipment, index) => (
-            <Image
-              key={index}
-              src={shipment}
-              alt='Logo Shipment'
-              width={280}
-              height={120}
-              style={{
-                maxWidth: "100%",
-                objectFit: "contain",
-              }}
-            />
-          ))}
-        </Center>
+        <Reveal>
+          <Center
+            gap='2rem'
+            flexDir={{ base: "column", lg: "row" }}
+            alignItems='center'>
+            {shippment.map((shipment, index) => (
+              <Image
+                key={index}
+                src={shipment}
+                alt='Logo Shipment'
+                width={280}
+                height={120}
+                style={{
+                  maxWidth: "100%",
+                  objectFit: "contain",
+                }}
+              />
+            ))}
+          </Center>
+        </Reveal>
       </Center>
     </Container>
   );

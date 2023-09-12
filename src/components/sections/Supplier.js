@@ -1,9 +1,9 @@
 import { content } from "@/data/content";
 import { suppliers } from "@/data/support";
 import useLanguage from "@/store/language";
-import { Center, Container, Flex, Heading, Text } from "@chakra-ui/react";
+import { Center, Container, Flex, Heading, Text, Box } from "@chakra-ui/react";
 import Image from "next/image";
-
+import Reveal from "@/components/Reveal";
 const Supplier = () => {
   const { language } = useLanguage();
   return (
@@ -30,18 +30,21 @@ const Supplier = () => {
         </Heading>
         <Center gap='2rem' flexDir={{ base: "column", lg: "row" }}>
           {suppliers.map((supplier, index) => (
-            <Image
-              key={index}
-              src={supplier}
-              alt='Logo Supplier'
-              width={280}
-              height={120}
-              style={{
-                maxWidth: "100%",
-                height: "80px",
-                objectFit: "contain",
-              }}
-            />
+            <Box key={index}>
+              <Reveal>
+                <Image
+                  src={supplier}
+                  alt='Logo Supplier'
+                  width={280}
+                  height={120}
+                  style={{
+                    maxWidth: "100%",
+                    height: "80px",
+                    objectFit: "contain",
+                  }}
+                />
+              </Reveal>
+            </Box>
           ))}
         </Center>
       </Center>

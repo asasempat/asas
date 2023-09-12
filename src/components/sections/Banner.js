@@ -1,4 +1,4 @@
-import { Button, Center, Flex, Text } from "@chakra-ui/react";
+import { Button, Center, Fade, Flex, Text } from "@chakra-ui/react";
 
 const Banner = () => {
   const handleScrollDown = () => {
