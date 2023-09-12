@@ -78,7 +78,7 @@ const Customers = () => {
                   style={{
                     maxWidth: "100%",
                     width: "100%",
-                    height: "90px",
+                    height: "80px",
                     objectFit: "contain",
                   }}
                 />
@@ -118,7 +118,7 @@ const Customers = () => {
                   style={{
                     maxWidth: "100%",
                     width: "120px",
-                    height: "90px",
+                    height: "80px",
                     objectFit: "contain",
                   }}
                 />

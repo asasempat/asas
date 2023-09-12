@@ -8,7 +8,7 @@ const Supplier = () => {
   const { language } = useLanguage();
   return (
     <Container
-      maxW='1200px'
+      maxW='1400px'
       marginInline='auto'
       marginBlockStart='2rem'
       marginBlockEnd='3rem'>
@@ -39,6 +39,7 @@ const Supplier = () => {
                   height={120}
                   style={{
                     maxWidth: "100%",
+                    width: "100%",
                     height: "80px",
                     objectFit: "contain",
                   }}
