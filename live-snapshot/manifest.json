@@ -1,277 +1,531 @@
 {
   "source": "https://asas-empat.com",
-  "captured_at": "2026-12-23T07:31:34.774023+00:00",
-  "wget_exit_code": 8,
+  "captured_at": "2026-12-23T07:41:37.007558+00:00",
   "files": [
+    {
+      "path": "asas-empat.com/404.html",
+      "bytes": 23059,
+      "sha256": "b5cce49b9da536455c7c43cf35ecfafc51129559a3411afeb32cfbf28fcb9b52",
+      "url": "https://asas-empat.com/404",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
     {
       "path": "asas-empat.com/Banner.jpg",
       "bytes": 884359,
-      "sha256": "bf33ec57e584bb4f306a7cb9d1e6f031d0fae1b316e91badf7643dd2d3835391"
+      "sha256": "bf33ec57e584bb4f306a7cb9d1e6f031d0fae1b316e91badf7643dd2d3835391",
+      "url": "https://asas-empat.com/Banner.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/_next/static/chunks/79-177ada9990296022.js",
       "bytes": 37454,
-      "sha256": "0cd1dd31a937abc021d0319fe687564cdde5ebb878f716c080d8c21e7a9e91a4"
+      "sha256": "0cd1dd31a937abc021d0319fe687564cdde5ebb878f716c080d8c21e7a9e91a4",
+      "url": "https://asas-empat.com/_next/static/chunks/79-177ada9990296022.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/chunks/framework-63157d71ad419e09.js",
       "bytes": 141016,
-      "sha256": "9a67c791841e3e122c4961cbe8bac2ffbf8ccac274d6475ac4bf8597eede4379"
+      "sha256": "9a67c791841e3e122c4961cbe8bac2ffbf8ccac274d6475ac4bf8597eede4379",
+      "url": "https://asas-empat.com/_next/static/chunks/framework-63157d71ad419e09.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/chunks/main-7b07c6a356fe204f.js",
       "bytes": 102363,
-      "sha256": "531b29a2707a27618e34ba975addabbc9c96cb66cc3a4e6a50eb5f2913e313f9"
+      "sha256": "531b29a2707a27618e34ba975addabbc9c96cb66cc3a4e6a50eb5f2913e313f9",
+      "url": "https://asas-empat.com/_next/static/chunks/main-7b07c6a356fe204f.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/chunks/pages/_app-5fd6df4ed5f9104b.js",
       "bytes": 263480,
-      "sha256": "463ef7b59ed414de116b65fade200dfa34097c6a050bc2ce830edbdd4c4b40f4"
+      "sha256": "463ef7b59ed414de116b65fade200dfa34097c6a050bc2ce830edbdd4c4b40f4",
+      "url": "https://asas-empat.com/_next/static/chunks/pages/_app-5fd6df4ed5f9104b.js",
+      "status": 200,
+      "content_type": "application/javascript"
+    },
+    {
+      "path": "asas-empat.com/_next/static/chunks/pages/_error-54de1933a164a1ff.js",
+      "bytes": 247,
+      "sha256": "1e68a037b9603575a99e1ccab31364dbd6da66f53b631a24c014db817ec53787",
+      "url": "https://asas-empat.com/_next/static/chunks/pages/_error-54de1933a164a1ff.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/chunks/pages/index-fdbf1f6e8d3ad4ae.js",
       "bytes": 28883,
-      "sha256": "0fd9349ba6471e978afa22029106cfbc2312fdbbd3e727df7e0a2b32581c1782"
+      "sha256": "0fd9349ba6471e978afa22029106cfbc2312fdbbd3e727df7e0a2b32581c1782",
+      "url": "https://asas-empat.com/_next/static/chunks/pages/index-fdbf1f6e8d3ad4ae.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js",
       "bytes": 91381,
-      "sha256": "e903cec1d59e0157bcc7e4ac883ae6f866babb60e4aa01b9485aa096b9722200"
+      "sha256": "e903cec1d59e0157bcc7e4ac883ae6f866babb60e4aa01b9485aa096b9722200",
+      "url": "https://asas-empat.com/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/chunks/webpack-2d6c20b89449f43d.js",
       "bytes": 2179,
-      "sha256": "934a141450079ac16a9da78448c2e2c6dcd3dab7763c46564bb9fce965b3a44d"
+      "sha256": "934a141450079ac16a9da78448c2e2c6dcd3dab7763c46564bb9fce965b3a44d",
+      "url": "https://asas-empat.com/_next/static/chunks/webpack-2d6c20b89449f43d.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/css/caca10b41239f694.css",
       "bytes": 4116,
-      "sha256": "2a53b9079e962faa4876efedda40bd5079532cbf004ae77d8ce71239b2df855f"
+      "sha256": "2a53b9079e962faa4876efedda40bd5079532cbf004ae77d8ce71239b2df855f",
+      "url": "https://asas-empat.com/_next/static/css/caca10b41239f694.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8"
     },
     {
       "path": "asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_buildManifest.js",
       "bytes": 321,
-      "sha256": "915b32cad17e32c0370f05ee9fa4b9100313671735658bb94559c1f360165c9f"
+      "sha256": "915b32cad17e32c0370f05ee9fa4b9100313671735658bb94559c1f360165c9f",
+      "url": "https://asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_buildManifest.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_ssgManifest.js",
       "bytes": 77,
-      "sha256": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e"
+      "sha256": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e",
+      "url": "https://asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_ssgManifest.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/_next/static/media/034d78ad42e9620c-s.woff2",
       "bytes": 39504,
-      "sha256": "23617a1bf667dd6a29e2724ac6595e75924549d1c25e8672e2346ef38bc9984a"
+      "sha256": "23617a1bf667dd6a29e2724ac6595e75924549d1c25e8672e2346ef38bc9984a",
+      "url": "https://asas-empat.com/_next/static/media/034d78ad42e9620c-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/0484562807a97172-s.p.woff2",
       "bytes": 7992,
-      "sha256": "872e862918591a9e824dc03ed92f05729435ffbb8ebbb10eff7eda26592b1798"
+      "sha256": "872e862918591a9e824dc03ed92f05729435ffbb8ebbb10eff7eda26592b1798",
+      "url": "https://asas-empat.com/_next/static/media/0484562807a97172-s.p.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/29a4aea02fdee119-s.woff2",
       "bytes": 39204,
-      "sha256": "6eb8802d7319fcd48850eb38e41ed6ea12d917faafdfac7dae5614a517dc2b54"
+      "sha256": "6eb8802d7319fcd48850eb38e41ed6ea12d917faafdfac7dae5614a517dc2b54",
+      "url": "https://asas-empat.com/_next/static/media/29a4aea02fdee119-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/29e7bbdce9332268-s.woff2",
       "bytes": 39384,
-      "sha256": "6d8ef422be4d827037f6f2d5766a0808018876fa5e9aa9a92787fad9d1f17938"
+      "sha256": "6d8ef422be4d827037f6f2d5766a0808018876fa5e9aa9a92787fad9d1f17938",
+      "url": "https://asas-empat.com/_next/static/media/29e7bbdce9332268-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/8888a3826f4a3af4-s.p.woff2",
       "bytes": 7740,
-      "sha256": "289e0afc8be731a86822349e54557296f145926496bd2138db1bac0db77f77a2"
+      "sha256": "289e0afc8be731a86822349e54557296f145926496bd2138db1bac0db77f77a2",
+      "url": "https://asas-empat.com/_next/static/media/8888a3826f4a3af4-s.p.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/a1386beebedccca4-s.woff2",
       "bytes": 5448,
-      "sha256": "2477683a4b1200680780a759cc1b93b816410362dc5f4c74ebfeafa212bcb74d"
+      "sha256": "2477683a4b1200680780a759cc1b93b816410362dc5f4c74ebfeafa212bcb74d",
+      "url": "https://asas-empat.com/_next/static/media/a1386beebedccca4-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/b957ea75a84b6ea7-s.p.woff2",
       "bytes": 7848,
-      "sha256": "197a3cbd7290c242c5c765268cdd69a9a39867fdc80cd13071f243a81c56fb76"
+      "sha256": "197a3cbd7290c242c5c765268cdd69a9a39867fdc80cd13071f243a81c56fb76",
+      "url": "https://asas-empat.com/_next/static/media/b957ea75a84b6ea7-s.p.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/c3bc380753a8436c-s.woff2",
       "bytes": 5552,
-      "sha256": "72efc6a32cfd37c557108628cffa01153c480c3d4cde556744406e50b9d8e9f7"
+      "sha256": "72efc6a32cfd37c557108628cffa01153c480c3d4cde556744406e50b9d8e9f7",
+      "url": "https://asas-empat.com/_next/static/media/c3bc380753a8436c-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/db911767852bc875-s.woff2",
       "bytes": 39160,
-      "sha256": "9c8c47ee0aeaa2d378f4e5d5719ecbf05a601a35c285d0d48b888106bb15cf49"
+      "sha256": "9c8c47ee0aeaa2d378f4e5d5719ecbf05a601a35c285d0d48b888106bb15cf49",
+      "url": "https://asas-empat.com/_next/static/media/db911767852bc875-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/eafabf029ad39a43-s.p.woff2",
       "bytes": 7900,
-      "sha256": "3dc5d0c52428fe1696264907a1054ebbaac07f8cbe45832c105f819c2ae397c0"
+      "sha256": "3dc5d0c52428fe1696264907a1054ebbaac07f8cbe45832c105f819c2ae397c0",
+      "url": "https://asas-empat.com/_next/static/media/eafabf029ad39a43-s.p.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/f10b8e9d91f3edcb-s.woff2",
       "bytes": 5496,
-      "sha256": "f8f0c28661c88edbcee022a4a80657619e8931af8c2a47c28e230307e2af30e5"
+      "sha256": "f8f0c28661c88edbcee022a4a80657619e8931af8c2a47c28e230307e2af30e5",
+      "url": "https://asas-empat.com/_next/static/media/f10b8e9d91f3edcb-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/_next/static/media/fe0777f1195381cb-s.woff2",
       "bytes": 5640,
-      "sha256": "1fae5e73d2788ee1dea1d76eca3a9f157a0386de6be8c280d076a53a64c358a1"
+      "sha256": "1fae5e73d2788ee1dea1d76eca3a9f157a0386de6be8c280d076a53a64c358a1",
+      "url": "https://asas-empat.com/_next/static/media/fe0777f1195381cb-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "asas-empat.com/about.jpg",
       "bytes": 386615,
-      "sha256": "086b3986f31f0354e4a1b752ac0398f43dc64ca7db491631488d7b5aabee1d73"
+      "sha256": "086b3986f31f0354e4a1b752ac0398f43dc64ca7db491631488d7b5aabee1d73",
+      "url": "https://asas-empat.com/about.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/back_product.jpg",
       "bytes": 765091,
-      "sha256": "4aab41268f0c0cff6a43db92a16c15b534fe70eebe0b1896c91d914a39322bc9"
+      "sha256": "4aab41268f0c0cff6a43db92a16c15b534fe70eebe0b1896c91d914a39322bc9",
+      "url": "https://asas-empat.com/back_product.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/back_visi-misi.jpg",
       "bytes": 429243,
-      "sha256": "ab2cefc59efd836860604c4d68b14df811d10158fc4e0525843717606b17dff4"
+      "sha256": "ab2cefc59efd836860604c4d68b14df811d10158fc4e0525843717606b17dff4",
+      "url": "https://asas-empat.com/back_visi-misi.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
       "bytes": 1239,
-      "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8"
+      "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8",
+      "url": "https://asas-empat.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "status": 200,
+      "content_type": "application/javascript"
     },
     {
       "path": "asas-empat.com/customer_domestik/antam.jpg",
       "bytes": 16527,
-      "sha256": "c69a1c61ddf1831c22208b72c52a8f57a677f090fe28f4504bbccdc6c9e25ce9"
+      "sha256": "c69a1c61ddf1831c22208b72c52a8f57a677f090fe28f4504bbccdc6c9e25ce9",
+      "url": "https://asas-empat.com/customer_domestik/antam.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_domestik/indonesia_power.jpg",
       "bytes": 22191,
-      "sha256": "d3cdeec3a018b10caaaf9493a71d03e9f6c0111b8596acd8f1b4cbfa3023d703"
+      "sha256": "d3cdeec3a018b10caaaf9493a71d03e9f6c0111b8596acd8f1b4cbfa3023d703",
+      "url": "https://asas-empat.com/customer_domestik/indonesia_power.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_domestik/mega_ramin.jpg",
       "bytes": 10403,
-      "sha256": "025bf679842b4183b5dc3fe4bb2e6be5a1fbc201c1b65de6215f35aa2112e2d6"
+      "sha256": "025bf679842b4183b5dc3fe4bb2e6be5a1fbc201c1b65de6215f35aa2112e2d6",
+      "url": "https://asas-empat.com/customer_domestik/mega_ramin.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_domestik/pln.jpg",
       "bytes": 9529,
-      "sha256": "1361a50cf1a41defeca8f93132eae745e819c332599664379729d3513535fd27"
+      "sha256": "1361a50cf1a41defeca8f93132eae745e819c332599664379729d3513535fd27",
+      "url": "https://asas-empat.com/customer_domestik/pln.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_domestik/sumber_segara_primadaya.jpg",
       "bytes": 10519,
-      "sha256": "7aab793f4c9c7fe7e825088255e1d5614bdaa0ddc95c7682c35c488cfd671158"
+      "sha256": "7aab793f4c9c7fe7e825088255e1d5614bdaa0ddc95c7682c35c488cfd671158",
+      "url": "https://asas-empat.com/customer_domestik/sumber_segara_primadaya.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_domestik/sumber_urip.jpg",
       "bytes": 12593,
-      "sha256": "b9f2256d94c6bba7ccb6132b118fb64595de78b32b99849e1b365255b56f2e7a"
+      "sha256": "b9f2256d94c6bba7ccb6132b118fb64595de78b32b99849e1b365255b56f2e7a",
+      "url": "https://asas-empat.com/customer_domestik/sumber_urip.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_domestik/wanxiang_nikel.jpg",
       "bytes": 9284,
-      "sha256": "6ec2a9d1cc43323005db457cb4e25256775172cc10349a183f791cc36d4a6c52"
+      "sha256": "6ec2a9d1cc43323005db457cb4e25256775172cc10349a183f791cc36d4a6c52",
+      "url": "https://asas-empat.com/customer_domestik/wanxiang_nikel.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_domestik/well_harvest.jpg",
       "bytes": 13333,
-      "sha256": "fc35f8a85eb4f8e062ec2bc23fedfaa52262d35055977857023beb0625789199"
+      "sha256": "fc35f8a85eb4f8e062ec2bc23fedfaa52262d35055977857023beb0625789199",
+      "url": "https://asas-empat.com/customer_domestik/well_harvest.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_export/far_east_comodities.jpg",
       "bytes": 5827,
-      "sha256": "8ff105fa28d3a7a83fe36d86658fc8835cd0cca8e5b1c9069b597bc120bedc11"
+      "sha256": "8ff105fa28d3a7a83fe36d86658fc8835cd0cca8e5b1c9069b597bc120bedc11",
+      "url": "https://asas-empat.com/customer_export/far_east_comodities.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_export/glencore_internasional.jpg",
       "bytes": 13581,
-      "sha256": "1f623858312c883aad5221f3046f355fe880026597f3de6b7137c86f6e830cbc"
+      "sha256": "1f623858312c883aad5221f3046f355fe880026597f3de6b7137c86f6e830cbc",
+      "url": "https://asas-empat.com/customer_export/glencore_internasional.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "asas-empat.com/customer_export/trafigura_group-1.jpg",
+      "bytes": 15162,
+      "sha256": "8812cbc03813b4c8b31eb65a16940780068e73f67b10b5726d9e104d30d3300e",
+      "url": "https://asas-empat.com/customer_export/trafigura_group-1.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "asas-empat.com/customer_export/trafigura_group-2.jpg",
+      "bytes": 15080,
+      "sha256": "0231073a874504ccd69a3176770389be2cd416ef4ce99903b71145cd964fb9c8",
+      "url": "https://asas-empat.com/customer_export/trafigura_group-2.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/customer_export/trafigura_group.jpg",
       "bytes": 15321,
-      "sha256": "9665d14e2d11c1dde5546c89b31631352f230cbc96327449041c8e5e34ea006f"
+      "sha256": "9665d14e2d11c1dde5546c89b31631352f230cbc96327449041c8e5e34ea006f",
+      "url": "https://asas-empat.com/customer_export/trafigura_group.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/favicon-128x128.png",
       "bytes": 7245,
-      "sha256": "2116c422bda3c72a09503a8d07784b35aa10dc76b5238216b5cc762ee1ba7daf"
+      "sha256": "2116c422bda3c72a09503a8d07784b35aa10dc76b5238216b5cc762ee1ba7daf",
+      "url": "https://asas-empat.com/favicon-128x128.png",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "path": "asas-empat.com/favicon.ico",
+      "bytes": 1150,
+      "sha256": "033811689a0fc3d0b7f018acca0cfa6917df41793b28080e642ecf6d60e7fe96",
+      "url": "https://asas-empat.com/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon"
+    },
+    {
+      "path": "asas-empat.com/hamburger.png",
+      "bytes": 1090,
+      "sha256": "285fe85f8b3b5fc55d505f74aeb0db91171c5e8e53a1e01fe14ce00059a647cd",
+      "url": "https://asas-empat.com/hamburger.png",
+      "status": 200,
+      "content_type": "image/png"
     },
     {
       "path": "asas-empat.com/index.html",
-      "bytes": 65343,
-      "sha256": "92aceaf51ab024411d116b4ea7f9b2e69e1a0298fbe1e237a2c9f275dfb3da26"
+      "bytes": 65710,
+      "sha256": "b3731e10ba8eabddce357149655d4966162d6d7344384a9e47039f20bcdff908",
+      "url": "https://asas-empat.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8"
     },
     {
       "path": "asas-empat.com/legality.jpg",
       "bytes": 517586,
-      "sha256": "5c8c658248371a3118049fae0fb6aa873fd3ed4c2f18aa75215be3aefd8743ac"
+      "sha256": "5c8c658248371a3118049fae0fb6aa873fd3ed4c2f18aa75215be3aefd8743ac",
+      "url": "https://asas-empat.com/legality.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/logo_asas.png",
       "bytes": 3475,
-      "sha256": "362edccb363b186f291e3377f44020e0dff7c25508c8da82c6c6209920152479"
+      "sha256": "362edccb363b186f291e3377f44020e0dff7c25508c8da82c6c6209920152479",
+      "url": "https://asas-empat.com/logo_asas.png",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "path": "asas-empat.com/logo_master_red.png",
+      "bytes": 10407,
+      "sha256": "f58fe34aa32d85fa2b213e9b2e9d3376770a4324853e6e8c14dd9448d445715d",
+      "url": "https://asas-empat.com/logo_master_red.png",
+      "status": 200,
+      "content_type": "image/png"
     },
     {
       "path": "asas-empat.com/market_profile.jpg",
       "bytes": 240396,
-      "sha256": "a77e8285d336cf31e2b20a0fbcedb03999fbc81533fb445c4d31cccc4d011f30"
+      "sha256": "a77e8285d336cf31e2b20a0fbcedb03999fbc81533fb445c4d31cccc4d011f30",
+      "url": "https://asas-empat.com/market_profile.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "asas-empat.com/next.svg",
+      "bytes": 1375,
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "url": "https://asas-empat.com/next.svg",
+      "status": 200,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "path": "asas-empat.com/robots.txt",
+      "bytes": 2676,
+      "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+      "url": "https://asas-empat.com/robots.txt",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8"
     },
     {
       "path": "asas-empat.com/shipment/bumi_alam.jpg",
       "bytes": 16111,
-      "sha256": "f7acdee311f5a2f640ae9a0854e35a886ba5257d94d3ac88c9cd2bf4aafad2e9"
+      "sha256": "f7acdee311f5a2f640ae9a0854e35a886ba5257d94d3ac88c9cd2bf4aafad2e9",
+      "url": "https://asas-empat.com/shipment/bumi_alam.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "asas-empat.com/shipment/ghani_raya-1.jpg",
+      "bytes": 18306,
+      "sha256": "9c7faad166ba038c8cfe1df6a290dd4c14a2997268aa3f80be90e5fe4d09420c",
+      "url": "https://asas-empat.com/shipment/ghani_raya-1.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/shipment/ghani_raya.jpg",
       "bytes": 18306,
-      "sha256": "9c7faad166ba038c8cfe1df6a290dd4c14a2997268aa3f80be90e5fe4d09420c"
+      "sha256": "9c7faad166ba038c8cfe1df6a290dd4c14a2997268aa3f80be90e5fe4d09420c",
+      "url": "https://asas-empat.com/shipment/ghani_raya.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "asas-empat.com/supplier/KUD_pelita.jpg",
+      "bytes": 33006,
+      "sha256": "077fa1fd59c211de9f59725e6a0827016e857a8ba5db63c7e1b48a2cc76d3eda",
+      "url": "https://asas-empat.com/supplier/KUD_pelita.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/supplier/KUD_pelita.png",
       "bytes": 91178,
-      "sha256": "5266d3548e0b6007fa49655ea82b962abac6e9133659dc272694fde6438a96f3"
+      "sha256": "5266d3548e0b6007fa49655ea82b962abac6e9133659dc272694fde6438a96f3",
+      "url": "https://asas-empat.com/supplier/KUD_pelita.png",
+      "status": 200,
+      "content_type": "image/png"
     },
     {
       "path": "asas-empat.com/supplier/batubara_lahat.jpg",
       "bytes": 8574,
-      "sha256": "13254fe8743291f5027a36776481291a3de894af79c9661f52d66a87150aa6bd"
+      "sha256": "13254fe8743291f5027a36776481291a3de894af79c9661f52d66a87150aa6bd",
+      "url": "https://asas-empat.com/supplier/batubara_lahat.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/supplier/bima_putra_abadi.jpg",
       "bytes": 6184,
-      "sha256": "ab79cc50490da509207471fc317b94a1df3bb45ba6fcd240df2910640289e5c5"
+      "sha256": "ab79cc50490da509207471fc317b94a1df3bb45ba6fcd240df2910640289e5c5",
+      "url": "https://asas-empat.com/supplier/bima_putra_abadi.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/supplier/borneo_indonesia.jpg",
       "bytes": 7901,
-      "sha256": "de7ad0c0c581479a3557912f92a0d5346a88516390d82c392ac5382e3124b077"
+      "sha256": "de7ad0c0c581479a3557912f92a0d5346a88516390d82c392ac5382e3124b077",
+      "url": "https://asas-empat.com/supplier/borneo_indonesia.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/supplier/borneo_tala.jpg",
       "bytes": 66346,
-      "sha256": "620d17b90c72a880d7c3b0ba95e9c19ab9b7120352eb42107141fee604293da3"
+      "sha256": "620d17b90c72a880d7c3b0ba95e9c19ab9b7120352eb42107141fee604293da3",
+      "url": "https://asas-empat.com/supplier/borneo_tala.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/supplier/bumi_merapi.jpg",
       "bytes": 8945,
-      "sha256": "cdc4ee4ece2e0d6260a42ed25ca43fcf95ffb6c89d649c6e81dde83b91777662"
+      "sha256": "cdc4ee4ece2e0d6260a42ed25ca43fcf95ffb6c89d649c6e81dde83b91777662",
+      "url": "https://asas-empat.com/supplier/bumi_merapi.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/supplier/era_energi_mandiri.jpg",
       "bytes": 11418,
-      "sha256": "5721d237b17a31ba8eed868860396e6943bb83b7f1a23d403c198cfa0ef47718"
+      "sha256": "5721d237b17a31ba8eed868860396e6943bb83b7f1a23d403c198cfa0ef47718",
+      "url": "https://asas-empat.com/supplier/era_energi_mandiri.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "asas-empat.com/supplier/tunas_inti.jpg",
       "bytes": 6109,
-      "sha256": "0a028c54709db8d83b4be0827583caeb66b261013a6046e62e5328a3bb969b04"
+      "sha256": "0a028c54709db8d83b4be0827583caeb66b261013a6046e62e5328a3bb969b04",
+      "url": "https://asas-empat.com/supplier/tunas_inti.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "asas-empat.com/vercel.svg",
+      "bytes": 629,
+      "sha256": "3fa5cd757b418e18afc68ddebad55f443206e410327921ddb2bf1be731658880",
+      "url": "https://asas-empat.com/vercel.svg",
+      "status": 200,
+      "content_type": "image/svg+xml"
     }
   ],
   "limitations": [
-    "Public linked pages and assets only; original source, secrets, internal Cloudflare settings and databases are excluded.",
-    "Unlinked pages and assets referenced only dynamically by JavaScript may not be captured.",
-    "See download.log for failed requests; a nonzero wget exit code means the capture is partial."
+    "Public deployed output only; no authenticated Cloudflare export, private source, DNS zone, secrets or database.",
+    "Repository paths are discovery hints only; file bytes were fetched from the live site. Unavailable hints are not silently replaced with repository files.",
+    "Maps require internet. A public crawl cannot prove absence of unlinked files."
   ]
 }
