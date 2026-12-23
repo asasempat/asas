@@ -1,0 +1,100 @@
+name: Verify live snapshot restore
+on:
+  push:
+    branches: ['backup/live-2026-12-23']
+    paths: ['.github/workflows/verify-live-restore.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: backup/live-2026-12-23
+      - name: Install browser test tools
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Verify snapshot integrity and test local restore
+        env:
+          SITE_HOST: asas-empat.com
+        run: |
+          python3 - <<'PY'
+          import os,json,hashlib,threading,functools,re
+          from pathlib import Path
+          from urllib.parse import urlparse,unquote
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          
+          host=os.environ["SITE_HOST"]
+          root=Path("live-snapshot")/host
+          manifest=json.loads(Path("live-snapshot/manifest.json").read_text())
+          checks=[]
+          for item in manifest["files"]:
+           p=Path("live-snapshot")/item["path"]
+           checks.append({"path":item["path"],"ok":p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==item["sha256"]})
+          class Handler(SimpleHTTPRequestHandler):
+           def log_message(self,*args): pass
+           def translate_path(self,path):
+            original=super().translate_path(path)
+            if not Path(original).exists() and Path(original+".html").is_file(): return original+".html"
+            return original
+          server=ThreadingHTTPServer(("127.0.0.1",8765),functools.partial(Handler,directory=str(root.resolve())))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          report={"host":host,"hash_checks":checks,"runs":[],"repository_html_candidates":[str(p) for p in Path(".").rglob("*.html") if not str(p).startswith(("live-snapshot/",".git/"))][:200]}
+          with sync_playwright() as pw:
+           browser=pw.chromium.launch()
+           for mode,origin in [("live","https://"+host),("restored","http://127.0.0.1:8765")]:
+            context=browser.new_context(viewport={"width":1440,"height":1000})
+            page=context.new_page()
+            failures=[]; errors=[]; external=set()
+            page.on("pageerror",lambda e:errors.append(str(e)))
+            page.on("response",lambda r:failures.append({"url":r.url,"status":r.status}) if r.status>=400 else None)
+            page.on("requestfailed",lambda r:failures.append({"url":r.url,"error":r.failure}))
+            if mode=="restored":
+             def restrict(route):
+              h=urlparse(route.request.url).hostname
+              if h not in ("127.0.0.1","localhost",None):
+               external.add(route.request.url); route.abort()
+              else: route.continue_()
+             page.route("**/*",restrict)
+            results=[]
+            queue=["/"]
+            seen=set()
+            while queue and len(seen)<30:
+             path=queue.pop(0)
+             if path in seen: continue
+             seen.add(path)
+             try:
+              response=page.goto(origin+path,wait_until="networkidle",timeout=30000)
+              page.evaluate("window.scrollTo(0,document.body.scrollHeight)")
+              page.wait_for_timeout(1200)
+              links=page.locator("a[href]").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")
+              for link in links:
+               u=urlparse(link)
+               if u.scheme and u.scheme not in ("http","https"): continue
+               if u.netloc and u.hostname not in (host,"www."+host,"127.0.0.1"): continue
+               p=u.path or "/"
+               if not p.startswith("/"): p="/"+p
+               if p not in seen and not re.search(r"\.[a-zA-Z0-9]{1,6}$",p): queue.append(p)
+              broken=page.locator("img").evaluate_all("(els)=>els.filter(e=>!e.complete||e.naturalWidth===0).map(e=>e.getAttribute('src'))")
+              results.append({"path":path,"status":response.status if response else None,"title":page.title(),"text_length":len(page.locator("body").inner_text()),"broken_images":broken,"links":links})
+             except Exception as e: results.append({"path":path,"error":str(e)})
+            report["runs"].append({"mode":mode,"pages":results,"failures":failures,"page_errors":errors,"external_dependencies":sorted(external)})
+            context.close()
+           browser.close()
+          server.shutdown()
+          out=Path("live-snapshot/restore-audit.json")
+          out.write_text(json.dumps(report,indent=2)+"\n")
+          print(json.dumps({"hash_ok":all(x["ok"] for x in checks),"files":len(checks),"runs":[{"mode":r["mode"],"pages":r["pages"],"failures":r["failures"],"errors":r["page_errors"]} for r in report["runs"]]},indent=2))
+          
+          PY
+      - name: Save audit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live-snapshot/restore-audit.json
+          git commit -m "Record live website restore audit [skip ci]"
+          git push origin HEAD:refs/heads/backup/live-2026-12-23
