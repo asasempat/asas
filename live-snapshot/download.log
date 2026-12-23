@@ -1,0 +1,664 @@
+--2026-12-23 07:31:17--  https://asas-empat.com/
+Resolving asas-empat.com (asas-empat.com)... 104.21.94.8, 172.67.217.206, 2606:4700:3033::6815:5e08, ...
+Connecting to asas-empat.com (asas-empat.com)|104.21.94.8|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘live-snapshot/asas-empat.com/index.html’
+
+     0K .......... .......... .......... .......... .......... 41.7M
+    50K .......... ...                                          136M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:17 (49.0 MB/s) - ‘live-snapshot/asas-empat.com/index.html’ saved [65343]
+
+--2026-12-23 07:31:17--  https://asas-empat.com/favicon-128x128.png
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7245 (7.1K) [image/png]
+Saving to: ‘live-snapshot/asas-empat.com/favicon-128x128.png’
+
+     0K .......                                               100%  929K=0.008s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:18 (929 KB/s) - ‘live-snapshot/asas-empat.com/favicon-128x128.png’ saved [7245/7245]
+
+--2026-12-23 07:31:18--  https://asas-empat.com/_next/static/media/eafabf029ad39a43-s.p.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7900 (7.7K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/eafabf029ad39a43-s.p.woff2’
+
+     0K .......                                               100%  149M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:18 (149 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/eafabf029ad39a43-s.p.woff2’ saved [7900/7900]
+
+--2026-12-23 07:31:18--  https://asas-empat.com/_next/static/media/8888a3826f4a3af4-s.p.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7740 (7.6K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/8888a3826f4a3af4-s.p.woff2’
+
+     0K .......                                               100%  105M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:18 (105 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/8888a3826f4a3af4-s.p.woff2’ saved [7740/7740]
+
+--2026-12-23 07:31:18--  https://asas-empat.com/_next/static/media/0484562807a97172-s.p.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7992 (7.8K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/0484562807a97172-s.p.woff2’
+
+     0K .......                                               100%  135M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:18 (135 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/0484562807a97172-s.p.woff2’ saved [7992/7992]
+
+--2026-12-23 07:31:19--  https://asas-empat.com/_next/static/media/b957ea75a84b6ea7-s.p.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7848 (7.7K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/b957ea75a84b6ea7-s.p.woff2’
+
+     0K .......                                               100% 59.2M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:19 (59.2 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/b957ea75a84b6ea7-s.p.woff2’ saved [7848/7848]
+
+--2026-12-23 07:31:19--  https://asas-empat.com/_next/static/css/caca10b41239f694.css
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 4116 (4.0K) [text/css]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/css/caca10b41239f694.css’
+
+     0K ....                                                  100% 66.2M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:19 (66.2 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/css/caca10b41239f694.css’ saved [4116/4116]
+
+--2026-12-23 07:31:19--  https://asas-empat.com/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 91381 (89K) [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js’
+
+     0K .......... .......... .......... .......... .......... 56% 87.6M 0s
+    50K .......... .......... .......... .........            100%  119M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:19 (99.1 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js’ saved [91381/91381]
+
+--2026-12-23 07:31:20--  https://asas-empat.com/_next/static/chunks/webpack-2d6c20b89449f43d.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2179 (2.1K) [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/chunks/webpack-2d6c20b89449f43d.js’
+
+     0K ..                                                    100% 74.5M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:20 (74.5 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/chunks/webpack-2d6c20b89449f43d.js’ saved [2179/2179]
+
+--2026-12-23 07:31:20--  https://asas-empat.com/_next/static/chunks/framework-63157d71ad419e09.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 141016 (138K) [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/chunks/framework-63157d71ad419e09.js’
+
+     0K .......... .......... .......... .......... .......... 36%  133M 0s
+    50K .......... .......... .......... .......... .......... 72% 86.4M 0s
+   100K .......... .......... .......... .......              100%  327M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:20 (129 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/chunks/framework-63157d71ad419e09.js’ saved [141016/141016]
+
+--2026-12-23 07:31:20--  https://asas-empat.com/_next/static/chunks/main-7b07c6a356fe204f.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 102363 (100K) [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/chunks/main-7b07c6a356fe204f.js’
+
+     0K .......... .......... .......... .......... .......... 50% 27.8M 0s
+    50K .......... .......... .......... .......... ......... 100%  216M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:20 (49.2 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/chunks/main-7b07c6a356fe204f.js’ saved [102363/102363]
+
+--2026-12-23 07:31:20--  https://asas-empat.com/_next/static/chunks/pages/_app-5fd6df4ed5f9104b.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 263480 (257K) [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/chunks/pages/_app-5fd6df4ed5f9104b.js’
+
+     0K .......... .......... .......... .......... .......... 19% 82.8M 0s
+    50K .......... .......... .......... .......... .......... 38%  161M 0s
+   100K .......... .......... .......... .......... .......... 58% 71.8M 0s
+   150K .......... .......... .......... .......... .......... 77%  125M 0s
+   200K .......... .......... .......... .......... .......... 97%  227M 0s
+   250K .......                                               100% 71.6M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:21 (110 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/chunks/pages/_app-5fd6df4ed5f9104b.js’ saved [263480/263480]
+
+--2026-12-23 07:31:21--  https://asas-empat.com/_next/static/chunks/79-177ada9990296022.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 37454 (37K) [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/chunks/79-177ada9990296022.js’
+
+     0K .......... .......... .......... ......               100%  258M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:21 (258 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/chunks/79-177ada9990296022.js’ saved [37454/37454]
+
+--2026-12-23 07:31:21--  https://asas-empat.com/_next/static/chunks/pages/index-fdbf1f6e8d3ad4ae.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 28883 (28K) [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/chunks/pages/index-fdbf1f6e8d3ad4ae.js’
+
+     0K .......... .......... ........                        100%  259M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:21 (259 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/chunks/pages/index-fdbf1f6e8d3ad4ae.js’ saved [28883/28883]
+
+--2026-12-23 07:31:21--  https://asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_buildManifest.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 321 [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_buildManifest.js’
+
+     0K                                                       100% 16.3M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:22 (16.3 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_buildManifest.js’ saved [321/321]
+
+--2026-12-23 07:31:22--  https://asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_ssgManifest.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 77 [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_ssgManifest.js’
+
+     0K                                                       100%  365M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:22 (365 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_ssgManifest.js’ saved [77/77]
+
+--2026-12-23 07:31:22--  https://asas-empat.com/logo_asas.png
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 3475 (3.4K) [image/png]
+Saving to: ‘live-snapshot/asas-empat.com/logo_asas.png’
+
+     0K ...                                                   100%  121M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:22 (121 MB/s) - ‘live-snapshot/asas-empat.com/logo_asas.png’ saved [3475/3475]
+
+--2026-12-23 07:31:22--  https://asas-empat.com/Banner.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 884359 (864K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/Banner.jpg’
+
+     0K .......... .......... .......... .......... ..........  5% 41.8M 0s
+    50K .......... .......... .......... .......... .......... 11%  281M 0s
+   100K .......... .......... .......... .......... .......... 17% 80.0M 0s
+   150K .......... .......... .......... .......... .......... 23% 97.2M 0s
+   200K .......... .......... .......... .......... .......... 28%  223M 0s
+   250K .......... .......... .......... .......... .......... 34%  167M 0s
+   300K .......... .......... .......... .......... .......... 40%  333M 0s
+   350K .......... .......... .......... .......... .......... 46% 58.9M 0s
+   400K .......... .......... .......... .......... .......... 52%  107M 0s
+   450K .......... .......... .......... .......... .......... 57%  328M 0s
+   500K .......... .......... .......... .......... .......... 63%  184M 0s
+   550K .......... .......... .......... .......... .......... 69%  352M 0s
+   600K .......... .......... .......... .......... .......... 75%  337M 0s
+   650K .......... .......... .......... .......... .......... 81%  387M 0s
+   700K .......... .......... .......... .......... .......... 86%  128M 0s
+   750K .......... .......... .......... .......... .......... 92%  166M 0s
+   800K .......... .......... .......... .......... .......... 98%  263M 0s
+   850K .......... ...                                        100% 25.4T=0.006s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:22 (139 MB/s) - ‘live-snapshot/asas-empat.com/Banner.jpg’ saved [884359/884359]
+
+--2026-12-23 07:31:23--  https://asas-empat.com/about.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 386615 (378K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/about.jpg’
+
+     0K .......... .......... .......... .......... .......... 13%  239M 0s
+    50K .......... .......... .......... .......... .......... 26%  242M 0s
+   100K .......... .......... .......... .......... .......... 39%  223M 0s
+   150K .......... .......... .......... .......... .......... 52%  202M 0s
+   200K .......... .......... .......... .......... .......... 66%  274M 0s
+   250K .......... .......... .......... .......... .......... 79%  177M 0s
+   300K .......... .......... .......... .......... .......... 92%  198M 0s
+   350K .......... .......... .......                         100%  317M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:23 (223 MB/s) - ‘live-snapshot/asas-empat.com/about.jpg’ saved [386615/386615]
+
+--2026-12-23 07:31:23--  https://asas-empat.com/market_profile.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 240396 (235K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/market_profile.jpg’
+
+     0K .......... .......... .......... .......... .......... 21% 62.6M 0s
+    50K .......... .......... .......... .......... .......... 42%  138M 0s
+   100K .......... .......... .......... .......... .......... 63% 66.2M 0s
+   150K .......... .......... .......... .......... .......... 85%  349M 0s
+   200K .......... .......... .......... ....                 100%  289M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:23 (108 MB/s) - ‘live-snapshot/asas-empat.com/market_profile.jpg’ saved [240396/240396]
+
+--2026-12-23 07:31:23--  https://asas-empat.com/back_product.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 765091 (747K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/back_product.jpg’
+
+     0K .......... .......... .......... .......... ..........  6%  254M 0s
+    50K .......... .......... .......... .......... .......... 13%  196M 0s
+   100K .......... .......... .......... .......... .......... 20%  256M 0s
+   150K .......... .......... .......... .......... .......... 26%  306M 0s
+   200K .......... .......... .......... .......... .......... 33%  318M 0s
+   250K .......... .......... .......... .......... .......... 40%  250M 0s
+   300K .......... .......... .......... .......... .......... 46%  262M 0s
+   350K .......... .......... .......... .......... .......... 53%  303M 0s
+   400K .......... .......... .......... .......... .......... 60%  208M 0s
+   450K .......... .......... .......... .......... .......... 66%  382M 0s
+   500K .......... .......... .......... .......... .......... 73%  355M 0s
+   550K .......... .......... .......... .......... .......... 80%  379M 0s
+   600K .......... .......... .......... .......... .......... 86% 60.8M 0s
+   650K .......... .......... .......... .......... .......... 93%  353M 0s
+   700K .......... .......... .......... .......... .......   100%  113M=0.003s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:24 (211 MB/s) - ‘live-snapshot/asas-empat.com/back_product.jpg’ saved [765091/765091]
+
+--2026-12-23 07:31:24--  https://asas-empat.com/customer_domestik/antam.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 16527 (16K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_domestik/antam.jpg’
+
+     0K .......... ......                                     100%  269M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:24 (269 MB/s) - ‘live-snapshot/asas-empat.com/customer_domestik/antam.jpg’ saved [16527/16527]
+
+--2026-12-23 07:31:24--  https://asas-empat.com/customer_domestik/well_harvest.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 13333 (13K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_domestik/well_harvest.jpg’
+
+     0K .......... ...                                        100%  542M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:24 (542 MB/s) - ‘live-snapshot/asas-empat.com/customer_domestik/well_harvest.jpg’ saved [13333/13333]
+
+--2026-12-23 07:31:24--  https://asas-empat.com/customer_domestik/sumber_urip.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12593 (12K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_domestik/sumber_urip.jpg’
+
+     0K .......... ..                                         100%  436M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:25 (436 MB/s) - ‘live-snapshot/asas-empat.com/customer_domestik/sumber_urip.jpg’ saved [12593/12593]
+
+--2026-12-23 07:31:25--  https://asas-empat.com/customer_domestik/mega_ramin.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 10403 (10K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_domestik/mega_ramin.jpg’
+
+     0K ..........                                            100%  347M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:25 (347 MB/s) - ‘live-snapshot/asas-empat.com/customer_domestik/mega_ramin.jpg’ saved [10403/10403]
+
+--2026-12-23 07:31:25--  https://asas-empat.com/customer_domestik/wanxiang_nikel.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 9284 (9.1K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_domestik/wanxiang_nikel.jpg’
+
+     0K .........                                             100%  312M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:25 (312 MB/s) - ‘live-snapshot/asas-empat.com/customer_domestik/wanxiang_nikel.jpg’ saved [9284/9284]
+
+--2026-12-23 07:31:25--  https://asas-empat.com/customer_domestik/indonesia_power.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 22191 (22K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_domestik/indonesia_power.jpg’
+
+     0K .......... .......... .                               100%  243M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:26 (243 MB/s) - ‘live-snapshot/asas-empat.com/customer_domestik/indonesia_power.jpg’ saved [22191/22191]
+
+--2026-12-23 07:31:26--  https://asas-empat.com/customer_domestik/pln.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 9529 (9.3K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_domestik/pln.jpg’
+
+     0K .........                                             100%  323M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:26 (323 MB/s) - ‘live-snapshot/asas-empat.com/customer_domestik/pln.jpg’ saved [9529/9529]
+
+--2026-12-23 07:31:26--  https://asas-empat.com/customer_domestik/sumber_segara_primadaya.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 10519 (10K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_domestik/sumber_segara_primadaya.jpg’
+
+     0K ..........                                            100%  351M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:26 (351 MB/s) - ‘live-snapshot/asas-empat.com/customer_domestik/sumber_segara_primadaya.jpg’ saved [10519/10519]
+
+--2026-12-23 07:31:26--  https://asas-empat.com/customer_export/far_east_comodities.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5827 (5.7K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_export/far_east_comodities.jpg’
+
+     0K .....                                                 100%  303M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:27 (303 MB/s) - ‘live-snapshot/asas-empat.com/customer_export/far_east_comodities.jpg’ saved [5827/5827]
+
+--2026-12-23 07:31:27--  https://asas-empat.com/customer_export/glencore_internasional.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 13581 (13K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_export/glencore_internasional.jpg’
+
+     0K .......... ...                                        100%  502M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:27 (502 MB/s) - ‘live-snapshot/asas-empat.com/customer_export/glencore_internasional.jpg’ saved [13581/13581]
+
+--2026-12-23 07:31:27--  https://asas-empat.com/customer_export/trafigura_group.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 15321 (15K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/customer_export/trafigura_group.jpg’
+
+     0K .......... ....                                       100%  215M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:27 (215 MB/s) - ‘live-snapshot/asas-empat.com/customer_export/trafigura_group.jpg’ saved [15321/15321]
+
+--2026-12-23 07:31:27--  https://asas-empat.com/supplier/bumi_merapi.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 8945 (8.7K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/supplier/bumi_merapi.jpg’
+
+     0K ........                                              100%  201M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:28 (201 MB/s) - ‘live-snapshot/asas-empat.com/supplier/bumi_merapi.jpg’ saved [8945/8945]
+
+--2026-12-23 07:31:28--  https://asas-empat.com/supplier/era_energi_mandiri.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 11418 (11K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/supplier/era_energi_mandiri.jpg’
+
+     0K .......... .                                          100%  378M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:28 (378 MB/s) - ‘live-snapshot/asas-empat.com/supplier/era_energi_mandiri.jpg’ saved [11418/11418]
+
+--2026-12-23 07:31:28--  https://asas-empat.com/supplier/batubara_lahat.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 8574 (8.4K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/supplier/batubara_lahat.jpg’
+
+     0K ........                                              100%  246M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:28 (246 MB/s) - ‘live-snapshot/asas-empat.com/supplier/batubara_lahat.jpg’ saved [8574/8574]
+
+--2026-12-23 07:31:28--  https://asas-empat.com/supplier/bima_putra_abadi.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 6184 (6.0K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/supplier/bima_putra_abadi.jpg’
+
+     0K ......                                                100%  215M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:29 (215 MB/s) - ‘live-snapshot/asas-empat.com/supplier/bima_putra_abadi.jpg’ saved [6184/6184]
+
+--2026-12-23 07:31:29--  https://asas-empat.com/supplier/borneo_indonesia.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7901 (7.7K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/supplier/borneo_indonesia.jpg’
+
+     0K .......                                               100%  334M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:29 (334 MB/s) - ‘live-snapshot/asas-empat.com/supplier/borneo_indonesia.jpg’ saved [7901/7901]
+
+--2026-12-23 07:31:29--  https://asas-empat.com/supplier/tunas_inti.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 6109 (6.0K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/supplier/tunas_inti.jpg’
+
+     0K .....                                                 100%  104M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:29 (104 MB/s) - ‘live-snapshot/asas-empat.com/supplier/tunas_inti.jpg’ saved [6109/6109]
+
+--2026-12-23 07:31:29--  https://asas-empat.com/supplier/KUD_pelita.png
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 91178 (89K) [image/png]
+Saving to: ‘live-snapshot/asas-empat.com/supplier/KUD_pelita.png’
+
+     0K .......... .......... .......... .......... .......... 56% 24.5M 0s
+    50K .......... .......... .......... .........            100%  293M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:29 (41.0 MB/s) - ‘live-snapshot/asas-empat.com/supplier/KUD_pelita.png’ saved [91178/91178]
+
+--2026-12-23 07:31:30--  https://asas-empat.com/supplier/borneo_tala.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 66346 (65K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/supplier/borneo_tala.jpg’
+
+     0K .......... .......... .......... .......... .......... 77%  235M 0s
+    50K .......... ....                                       100%  273M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:30 (243 MB/s) - ‘live-snapshot/asas-empat.com/supplier/borneo_tala.jpg’ saved [66346/66346]
+
+--2026-12-23 07:31:30--  https://asas-empat.com/shipment/bumi_alam.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 16111 (16K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/shipment/bumi_alam.jpg’
+
+     0K .......... .....                                      100%  206M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:30 (206 MB/s) - ‘live-snapshot/asas-empat.com/shipment/bumi_alam.jpg’ saved [16111/16111]
+
+--2026-12-23 07:31:30--  https://asas-empat.com/shipment/ghani_raya.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 18306 (18K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/shipment/ghani_raya.jpg’
+
+     0K .......... .......                                    100%  221M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:31 (221 MB/s) - ‘live-snapshot/asas-empat.com/shipment/ghani_raya.jpg’ saved [18306/18306]
+
+--2026-12-23 07:31:31--  https://asas-empat.com/back_visi-misi.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 429243 (419K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/back_visi-misi.jpg’
+
+     0K .......... .......... .......... .......... .......... 11% 91.1M 0s
+    50K .......... .......... .......... .......... .......... 23%  122M 0s
+   100K .......... .......... .......... .......... .......... 35% 54.0M 0s
+   150K .......... .......... .......... .......... .......... 47%  121M 0s
+   200K .......... .......... .......... .......... .......... 59%  333M 0s
+   250K .......... .......... .......... .......... .......... 71% 41.1M 0s
+   300K .......... .......... .......... .......... .......... 83%  360M 0s
+   350K .......... .......... .......... .......... .......... 95%  236M 0s
+   400K .......... .........                                  100%  586M=0.004s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:31 (104 MB/s) - ‘live-snapshot/asas-empat.com/back_visi-misi.jpg’ saved [429243/429243]
+
+--2026-12-23 07:31:31--  https://asas-empat.com/legality.jpg
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 517586 (505K) [image/jpeg]
+Saving to: ‘live-snapshot/asas-empat.com/legality.jpg’
+
+     0K .......... .......... .......... .......... ..........  9%  289M 0s
+    50K .......... .......... .......... .......... .......... 19%  307M 0s
+   100K .......... .......... .......... .......... .......... 29%  338M 0s
+   150K .......... .......... .......... .......... .......... 39%  163M 0s
+   200K .......... .......... .......... .......... .......... 49%  193M 0s
+   250K .......... .......... .......... .......... .......... 59%  319M 0s
+   300K .......... .......... .......... .......... .......... 69%  328M 0s
+   350K .......... .......... .......... .......... .......... 79%  161M 0s
+   400K .......... .......... .......... .......... .......... 89%  228M 0s
+   450K .......... .......... .......... .......... .......... 98%  295M 0s
+   500K .....                                                 100% 10.2T=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:31 (245 MB/s) - ‘live-snapshot/asas-empat.com/legality.jpg’ saved [517586/517586]
+
+--2026-12-23 07:31:32--  https://asas-empat.com/cdn-cgi/l/email-protection
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-23 07:31:32 ERROR 404: Not Found.
+
+--2026-12-23 07:31:32--  https://asas-empat.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1239 (1.2K) [application/javascript]
+Saving to: ‘live-snapshot/asas-empat.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js’
+
+     0K .                                                     100% 13.0M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:32 (13.0 MB/s) - ‘live-snapshot/asas-empat.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js’ saved [1239/1239]
+
+--2026-12-23 07:31:32--  https://asas-empat.com/_next/static/media/034d78ad42e9620c-s.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 39504 (39K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/034d78ad42e9620c-s.woff2’
+
+     0K .......... .......... .......... ........             100%  192M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:32 (192 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/034d78ad42e9620c-s.woff2’ saved [39504/39504]
+
+--2026-12-23 07:31:32--  https://asas-empat.com/_next/static/media/fe0777f1195381cb-s.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5640 (5.5K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/fe0777f1195381cb-s.woff2’
+
+     0K .....                                                 100%  201M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:32 (201 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/fe0777f1195381cb-s.woff2’ saved [5640/5640]
+
+--2026-12-23 07:31:33--  https://asas-empat.com/_next/static/media/db911767852bc875-s.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 39160 (38K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/db911767852bc875-s.woff2’
+
+     0K .......... .......... .......... ........             100%  268M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:33 (268 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/db911767852bc875-s.woff2’ saved [39160/39160]
+
+--2026-12-23 07:31:33--  https://asas-empat.com/_next/static/media/f10b8e9d91f3edcb-s.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5496 (5.4K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/f10b8e9d91f3edcb-s.woff2’
+
+     0K .....                                                 100%  163M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:33 (163 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/f10b8e9d91f3edcb-s.woff2’ saved [5496/5496]
+
+--2026-12-23 07:31:33--  https://asas-empat.com/_next/static/media/29e7bbdce9332268-s.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 39384 (38K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/29e7bbdce9332268-s.woff2’
+
+     0K .......... .......... .......... ........             100%  301M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:33 (301 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/29e7bbdce9332268-s.woff2’ saved [39384/39384]
+
+--2026-12-23 07:31:33--  https://asas-empat.com/_next/static/media/c3bc380753a8436c-s.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5552 (5.4K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/c3bc380753a8436c-s.woff2’
+
+     0K .....                                                 100%  196M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:34 (196 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/c3bc380753a8436c-s.woff2’ saved [5552/5552]
+
+--2026-12-23 07:31:34--  https://asas-empat.com/_next/static/media/29a4aea02fdee119-s.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 39204 (38K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/29a4aea02fdee119-s.woff2’
+
+     0K .......... .......... .......... ........             100% 52.5M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:34 (52.5 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/29a4aea02fdee119-s.woff2’ saved [39204/39204]
+
+--2026-12-23 07:31:34--  https://asas-empat.com/_next/static/media/a1386beebedccca4-s.woff2
+Reusing existing connection to asas-empat.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5448 (5.3K) [font/woff2]
+Saving to: ‘live-snapshot/asas-empat.com/_next/static/media/a1386beebedccca4-s.woff2’
+
+     0K .....                                                 100%  199M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:34 (199 MB/s) - ‘live-snapshot/asas-empat.com/_next/static/media/a1386beebedccca4-s.woff2’ saved [5448/5448]
+
+FINISHED --2026-12-23 07:31:34--
+Total wall clock time: 17s
+Downloaded: 53 files, 4.4M in 0.04s (110 MB/s)
