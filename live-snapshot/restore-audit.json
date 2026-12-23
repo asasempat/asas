@@ -1,0 +1,283 @@
+{
+  "host": "asas-empat.com",
+  "hash_checks": [
+    {
+      "path": "asas-empat.com/Banner.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/chunks/79-177ada9990296022.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/chunks/framework-63157d71ad419e09.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/chunks/main-7b07c6a356fe204f.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/chunks/pages/_app-5fd6df4ed5f9104b.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/chunks/pages/index-fdbf1f6e8d3ad4ae.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/chunks/webpack-2d6c20b89449f43d.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/css/caca10b41239f694.css",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_buildManifest.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/iZfEmH5aML3EuGmIMmlAh/_ssgManifest.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/034d78ad42e9620c-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/0484562807a97172-s.p.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/29a4aea02fdee119-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/29e7bbdce9332268-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/8888a3826f4a3af4-s.p.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/a1386beebedccca4-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/b957ea75a84b6ea7-s.p.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/c3bc380753a8436c-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/db911767852bc875-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/eafabf029ad39a43-s.p.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/f10b8e9d91f3edcb-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/_next/static/media/fe0777f1195381cb-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/about.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/back_product.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/back_visi-misi.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_domestik/antam.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_domestik/indonesia_power.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_domestik/mega_ramin.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_domestik/pln.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_domestik/sumber_segara_primadaya.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_domestik/sumber_urip.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_domestik/wanxiang_nikel.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_domestik/well_harvest.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_export/far_east_comodities.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_export/glencore_internasional.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/customer_export/trafigura_group.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/favicon-128x128.png",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/index.html",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/legality.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/logo_asas.png",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/market_profile.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/shipment/bumi_alam.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/shipment/ghani_raya.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/supplier/KUD_pelita.png",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/supplier/batubara_lahat.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/supplier/bima_putra_abadi.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/supplier/borneo_indonesia.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/supplier/borneo_tala.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/supplier/bumi_merapi.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/supplier/era_energi_mandiri.jpg",
+      "ok": true
+    },
+    {
+      "path": "asas-empat.com/supplier/tunas_inti.jpg",
+      "ok": true
+    }
+  ],
+  "runs": [
+    {
+      "mode": "live",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "title": "Asas Empat Saudara",
+          "text_length": 4266,
+          "broken_images": [],
+          "links": [
+            "/#about",
+            "/#profile",
+            "/#products",
+            "/#customers",
+            "/#visionmision",
+            "/#legality",
+            "/#bod",
+            "/#contact"
+          ]
+        }
+      ],
+      "failures": [],
+      "page_errors": [],
+      "external_dependencies": []
+    },
+    {
+      "mode": "restored",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "title": "Asas Empat Saudara",
+          "text_length": 4266,
+          "broken_images": [
+            "/logo_master_red.png"
+          ],
+          "links": [
+            "/#about",
+            "/#profile",
+            "/#products",
+            "/#customers",
+            "/#visionmision",
+            "/#legality",
+            "/#bod",
+            "/#contact"
+          ]
+        }
+      ],
+      "failures": [
+        {
+          "url": "http://127.0.0.1:8765/logo_master_red.png",
+          "status": 404
+        },
+        {
+          "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.261053961416!2d106.80777327582248!3d-6.2292739937588095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f19c6e35b28f%3A0x748573069d39f637!2s18%20Parc%20Place%20SCBD!5e0!3m2!1sid!2sid!4v1694232864754!5m2!1sid!2sid",
+          "error": "net::ERR_FAILED"
+        }
+      ],
+      "page_errors": [],
+      "external_dependencies": [
+        "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.261053961416!2d106.80777327582248!3d-6.2292739937588095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f19c6e35b28f%3A0x748573069d39f637!2s18%20Parc%20Place%20SCBD!5e0!3m2!1sid!2sid!4v1694232864754!5m2!1sid!2sid"
+      ]
+    }
+  ],
+  "repository_html_candidates": []
+}
