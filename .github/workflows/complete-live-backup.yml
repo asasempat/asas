@@ -1,0 +1,198 @@
+name: Complete public live website backup
+on:
+  push:
+    branches: ['backup/live-2026-12-23']
+    paths: ['.github/workflows/complete-live-backup.yml']
+permissions:
+  contents: write
+jobs:
+  capture-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: backup/live-2026-12-23
+      - name: Install browser tools
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Capture dynamic assets and test restore
+        env:
+          SITE_HOST: asas-empat.com
+        run: |
+          python3 - <<'PY'
+          import os,re,json,hashlib,datetime,threading,functools
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          from urllib.parse import urlparse,urljoin,unquote,quote,urldefrag
+          from html.parser import HTMLParser
+          from concurrent.futures import ThreadPoolExecutor
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          HOST=os.environ["SITE_HOST"]; ORIGIN="https://"+HOST
+          BASE=Path("live-snapshot"); ROOT=BASE/HOST; ROOT.mkdir(parents=True,exist_ok=True)
+          records={}; attempts={}; pending=set(); routes={"/"}; external=set(); total=0
+          EXT=re.compile(r"\.(?:html?|css|js|mjs|json|png|jpe?g|gif|svg|webp|ico|woff2?|ttf|eot|pdf|mp4|webm|avif|txt|xml|map)$",re.I)
+          def enqueue(value,base=ORIGIN+"/"):
+           if not isinstance(value,str) or not value or value.startswith(("data:","mailto:","tel:","javascript:","#")): return
+           url=urldefrag(urljoin(base,value.replace("\\/","/")))[0]; u=urlparse(url)
+           if u.scheme not in ("http","https"): return
+           if u.hostname not in (HOST,"www."+HOST): external.add(url); return
+           if u.query: return
+           path=unquote(u.path or "/")
+           if any(x in (".","..") for x in path.split("/")) or "\x00" in path or path.startswith("/cdn-cgi/l/email-protection"): return
+           pending.add(path)
+           if not Path(path).suffix or path.endswith((".html","/")): routes.add(path)
+          class Links(HTMLParser):
+           def __init__(self,base): super().__init__(); self.base=base
+           def handle_starttag(self,tag,attrs):
+            for k,v in attrs:
+             if k in ("src","href","poster","data-src"): enqueue(v,self.base)
+             elif k=="srcset" and v:
+              for item in v.split(","): enqueue(item.strip().split(" ")[0],self.base)
+          def discover(body,path,mime):
+           if not any(x in mime for x in ("html","javascript","css","json","xml","text/plain")) and not path.endswith((".js",".css",".json",".html",".xml",".txt")): return
+           text=body.decode("utf-8",errors="replace")
+           if "html" in mime: Links(ORIGIN+path).feed(text)
+           for match in re.finditer(r"""["']([^"'\s<>]{1,500})["']""",text):
+            value=match.group(1).replace("\\/","/")
+            if value.startswith("static/"): enqueue("/_next/"+value)
+            elif value.startswith(("/","./","../","https://")) and EXT.search(urlparse(value).path): enqueue(value,ORIGIN+path)
+           for value in re.findall(r"url\(\s*['\"]?([^)'\"\s]+)",text): enqueue(value,ORIGIN+path)
+           if "_buildManifest.js" in path:
+            for route in re.findall(r'"(/[^"]*)"\s*:',text):
+             if route not in ("/_app","/_error"): enqueue(route)
+           if path.endswith(".xml"):
+            for value in re.findall(r"<loc>\s*(.*?)\s*</loc>",text): enqueue(value)
+          def destination(path,mime):
+           parts=path.lstrip("/")
+           if not parts: return ROOT/"index.html"
+           if path.endswith("/"): return ROOT/parts/"index.html"
+           if "html" in mime and not Path(parts).suffix: return ROOT/(parts+".html")
+           return ROOT/parts
+          def retrieve(path):
+           url=ORIGIN+quote(path,safe="/:@!$&'()*+,;=-._~%")
+           try:
+            response=urlopen(Request(url,headers={"User-Agent":"DUTA-Authorized-Website-Backup/1.0","Accept-Encoding":"identity"}),timeout=20)
+            body=response.read(60*1024*1024+1)
+            if len(body)>60*1024*1024: return path,None,None,"oversize",None
+            if urlparse(response.url).hostname not in (HOST,"www."+HOST): return path,None,None,"external_redirect",None
+            return path,response.status,response.headers.get("Content-Type",""),body,response.url
+           except HTTPError as e:
+            if path=="/404.html" and e.code==404: return path,404,e.headers.get("Content-Type",""),e.read(),url
+            return path,e.code,None,None,url
+           except Exception as e: return path,None,None,str(e),url
+          def drain():
+           global total
+           while pending-set(attempts):
+            batch=sorted(pending-set(attempts))[:40]
+            pending.difference_update(batch)
+            if len(attempts)+len(batch)>5000: raise RuntimeError("5000 request limit")
+            with ThreadPoolExecutor(max_workers=5) as pool: results=list(pool.map(retrieve,batch))
+            for path,status,mime,body,url in results:
+             attempts[path]={"status":status,"error":body if isinstance(body,str) else None}
+             if not isinstance(body,bytes): continue
+             suffix=Path(path).suffix.lower()
+             if mime and "html" in mime and suffix not in ("",".html",".htm"):
+              attempts[path]["error"]="HTML instead of asset"; continue
+             dest=destination(path,mime or ""); dest.parent.mkdir(parents=True,exist_ok=True); dest.write_bytes(body)
+             total+=len(body)
+             if total>500*1024*1024: raise RuntimeError("500 MiB limit")
+             records[str(dest.relative_to(BASE))]={"url":url,"status":status,"content_type":mime}
+             discover(body,path,mime or "")
+           pending.clear()
+          candidates={"/","/robots.txt","/sitemap.xml","/404.html"}
+          for p in Path(".").rglob("*"):
+           if not p.is_file() or str(p).startswith((".git/","live-snapshot/",".github/")): continue
+           s=p.as_posix()
+           if s.startswith("public/"): s=s[7:]
+           elif s.startswith("out/"): s=s[4:]
+           elif not (s.startswith("_next/") or "/" not in s or s.startswith(("gallery/","client/","detail-pdf-ship/","customer_","supplier/","shipment/"))): continue
+           if EXT.search(s): candidates.add("/"+s)
+          for p in ROOT.rglob("*"):
+           if p.is_file(): candidates.add("/"+p.relative_to(ROOT).as_posix())
+          pending.update(candidates); drain()
+          with sync_playwright() as pw:
+           browser=pw.chromium.launch()
+           context=browser.new_context(viewport={"width":1440,"height":1000}); page=context.new_page()
+           captured_requests=set()
+           def note(req):
+            u=urlparse(req.url)
+            if u.hostname in (HOST,"www."+HOST) and req.method=="GET" and not u.query: captured_requests.add(u.path or "/")
+           page.on("request",note)
+           live_pages=[]; visited=set()
+           for round_no in range(3):
+            todo=[p for p in sorted(routes) if p not in visited and p not in ("/404.html","/robots.txt","/sitemap.xml") and (not Path(p).suffix or p.endswith((".html","/"))) and attempts.get(p,{}).get("status")==200]
+            for path in todo[:40]:
+             visited.add(path)
+             try:
+              r=page.goto(ORIGIN+path,wait_until="domcontentloaded",timeout=30000); page.wait_for_timeout(1200)
+              height=page.evaluate("document.body.scrollHeight")
+              for y in range(0,min(height,30000),700):
+               page.evaluate("(y)=>window.scrollTo(0,y)",y); page.wait_for_timeout(80)
+              for link in page.locator("a[href]").evaluate_all("(es)=>es.map(e=>e.href)"): enqueue(link,ORIGIN+path)
+              for b in page.locator("button").all()[:30]:
+               try:
+                if b.evaluate("(e)=>!!e.closest('form')") or b.get_attribute("type")=="submit": continue
+                if re.search(r"send|submit|kirim|login|sign|delete|hapus",(b.inner_text() or "").lower()): continue
+                b.click(timeout=800); page.wait_for_timeout(150)
+               except Exception: pass
+              page.goto(ORIGIN+path,wait_until="domcontentloaded",timeout=30000); page.wait_for_timeout(1200)
+              for y in range(0,min(height,30000),700):
+               page.evaluate("(y)=>window.scrollTo(0,y)",y); page.wait_for_timeout(80)
+              live_pages.append({"path":path,"status":r.status if r else None,"title":page.title(),"text":page.locator("body").inner_text(),"broken_images":page.locator("img").evaluate_all("(es)=>es.filter(e=>!e.complete||!e.naturalWidth).map(e=>e.getAttribute('src'))")})
+             except Exception as e: live_pages.append({"path":path,"error":str(e)})
+            pending.update(captured_requests); drain()
+           context.close()
+           class Handler(SimpleHTTPRequestHandler):
+            def log_message(self,*args): pass
+            def translate_path(self,path):
+             original=super().translate_path(path)
+             if not Path(original).exists() and Path(original+".html").is_file(): return original+".html"
+             return original
+           server=ThreadingHTTPServer(("127.0.0.1",8765),functools.partial(Handler,directory=str(ROOT.resolve())))
+           threading.Thread(target=server.serve_forever,daemon=True).start()
+           restored=[]; local_failures=[]; external_blocked=set(); errors=[]
+           context=browser.new_context(viewport={"width":1440,"height":1000}); page=context.new_page()
+           def restrict(route):
+            if urlparse(route.request.url).hostname not in ("127.0.0.1","localhost",None): external_blocked.add(route.request.url); route.abort()
+            else: route.continue_()
+           page.route("**/*",restrict)
+           page.on("response",lambda r:local_failures.append({"url":r.url,"status":r.status}) if r.status>=400 else None)
+           page.on("pageerror",lambda e:errors.append(str(e)))
+           for live in live_pages:
+            path=live["path"]
+            try:
+             r=page.goto("http://127.0.0.1:8765"+path,wait_until="domcontentloaded",timeout=30000); page.wait_for_timeout(1200)
+             for y in range(0,min(page.evaluate("document.body.scrollHeight"),30000),700):
+              page.evaluate("(y)=>window.scrollTo(0,y)",y); page.wait_for_timeout(80)
+             page.wait_for_timeout(600)
+             restored.append({"path":path,"status":r.status if r else None,"title":page.title(),"text_matches_live":page.locator("body").inner_text()==live.get("text"),"broken_images":page.locator("img").evaluate_all("(es)=>es.filter(e=>!e.complete||!e.naturalWidth).map(e=>e.getAttribute('src'))")})
+            except Exception as e: restored.append({"path":path,"error":str(e)})
+           context.close(); browser.close(); server.shutdown()
+          files=[]
+          for p in sorted(ROOT.rglob("*")):
+           if p.is_file():
+            entry={"path":str(p.relative_to(BASE)),"bytes":p.stat().st_size,"sha256":hashlib.sha256(p.read_bytes()).hexdigest()}
+            entry.update(records.get(entry["path"],{"capture":"retained from initial live snapshot"})); files.append(entry)
+          report={"captured_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source":ORIGIN,"file_count":len(files),"bytes":sum(x["bytes"] for x in files),"routes_discovered":sorted(routes),"live_pages":[{k:v for k,v in x.items() if k!="text"} for x in live_pages],"restored_pages":restored,"local_http_failures":local_failures,"javascript_errors":errors,"external_dependencies":sorted(external_blocked),"unavailable_candidates":[{"path":p,**r} for p,r in attempts.items() if r["status"]!=200 or r["error"]],"limits":["Public deployed output only; no authenticated Cloudflare export, private source, DNS zone, secrets or database.","Repository paths are discovery hints only; file bytes were fetched from the live site. Unavailable hints are not silently replaced with repository files.","Maps require internet. A public crawl cannot prove absence of unlinked files."],"restore_test_passed":bool(restored) and all(x.get("status")==200 and x.get("text_matches_live") and not x.get("broken_images") for x in restored) and not local_failures and not errors}
+          (BASE/"manifest.json").write_text(json.dumps({"source":ORIGIN,"captured_at":report["captured_at"],"files":files,"limitations":report["limits"]},indent=2)+"\n")
+          (BASE/"restore-audit-full.json").write_text(json.dumps(report,indent=2)+"\n")
+          (BASE/"SHA256SUMS").write_text("".join(x["sha256"]+"  "+x["path"]+"\n" for x in files))
+          (BASE/"RESTORE.md").write_text("# Restore deployed static website\n\nSource: "+ORIGIN+"\n\n1. Check out the backup branch.\n2. From live-snapshot run: sha256sum -c SHA256SUMS\n3. Serve/deploy only "+HOST+"/ as the document root, not the repo root.\n4. Use clean URLs: /pdf resolves to /pdf.html; missing routes use 404.html.\n5. Cloudflare Pages Direct Upload: choose the site directory. Workers: use the example asset config, with a separate new Worker name for testing.\n6. Verify every route in restore-audit-full.json before changing production DNS.\n\nThis is deployed output, not original source. Cloudflare settings, DNS, permissions, secrets and private databases are not exported. Google Maps needs internet. Example configuration is a restore aid, not an account export.\n")
+          (BASE/"wrangler.restore.example.jsonc").write_text(json.dumps({"name":"restore-"+HOST.replace(".","-"),"compatibility_date":"2026-12-23","assets":{"directory":"./"+HOST}},indent=2)+"\n")
+          print(json.dumps({"files":len(files),"bytes":report["bytes"],"restore_test_passed":report["restore_test_passed"],"pages":restored,"local_failures":local_failures,"errors":errors},indent=2))
+          
+          PY
+      - name: Verify hashes and save complete capture with restore report
+        run: |
+          cd live-snapshot
+          sha256sum -c SHA256SUMS
+          cd ..
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --force live-snapshot
+          git commit -m "Complete live asset capture and record restore verification [skip ci]"
+          git push origin HEAD:refs/heads/backup/live-2026-12-23
